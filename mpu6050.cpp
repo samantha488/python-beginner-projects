@@ -1,3 +1,5 @@
+//just make this usable for projects as templates #MPU6050
+
 #include <Wire.h>               // Library for I2C communication
 #include <Adafruit_MPU6050.h>   // Library for the MPU6050 sensor
 #include <Adafruit_Sensor.h>    // Gives us the sensors_event_t data type
